@@ -1,0 +1,18 @@
+> This page is mirrored automatically from [`docs/en/README.md`](https://github.com/Schnuecks/plateshelf/blob/main/docs/en/README.md) (main). Changes made here are overwritten; please suggest them as a pull request.
+
+# PlateShelf documentation
+
+**English** · [Deutsch](Dokumentation) · [← PlateShelf](https://github.com/Schnuecks/plateshelf/blob/main/README.md)
+
+- [Installation](Installation): requirements, quick start, updating, reverse proxy,
+  data and backups
+- [Configuration](Configuration): all settings in the `.env`, sign-in, secrets and
+  Docker secrets
+- [Usage](Usage): library and projects, uploading, 3D preview, costs, trash,
+  language and theme
+- [Printers and print history](Printers): direct import from Bambu Lab, Prusa and
+  Klipper printers, print history and statistics
+- [Dashboard widget](Dashboard): key figures as JSON, e.g. for Homepage
+- [Development](Development): running locally, tests, translations, releases
+
+What changed in each version is listed in the [CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/main/CHANGELOG.md).
