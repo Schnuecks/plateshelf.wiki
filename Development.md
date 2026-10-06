@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/main/docs/en/development.md) (main). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/v0.8.17/docs/en/development.md) (v0.8.17). Changes made here are overwritten; please suggest them as a pull request.
 
 # Development
 
