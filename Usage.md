@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v0.9.2/docs/en/usage.md) (v0.9.2). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v0.10.0/docs/en/usage.md) (v0.10.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Usage
 
@@ -72,6 +72,20 @@ cover” goes back to the slicer preview.
 - The photos lie in the library under `.photos/`, like the trash under `.trash/`, so they are
   part of your library backup. If a project goes to the trash, its photos come back with it;
   once it is deleted permanently, they are removed as well.
+
+## Thumbnails
+
+Every slicer puts different images into its files: PrusaSlicer draws the print bed, Bambu
+Studio doesn’t, Cura often adds no image at all. To keep the overview consistent, PlateShelf
+draws its own thumbnails from the toolpaths, all in the same style: at an angle from the front
+and from above, in the filament colours, on a plate the size of the printer.
+
+- The images are created in the background together with the 3D preview (about 1–2 seconds
+  per plate). Until then PlateShelf shows the slicer’s image. With `PREVIEW_PREBUILD=false`
+  they are only created when the 3D preview is first opened.
+- Under “Settings” → “Thumbnails” you choose: own images with print plate (default), own
+  images without print plate, or the images from the slicer again.
+- Files without a thumbnail of their own, for example from Cura, get an image this way.
 
 ## 3D preview
 
