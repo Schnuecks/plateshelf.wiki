@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/dashboard.md`](https://github.com/Schnuecks/plateshelf/blob/v0.8.18/docs/en/dashboard.md) (v0.8.18). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/dashboard.md`](https://github.com/Schnuecks/plateshelf/blob/v0.9.0/docs/en/dashboard.md) (v0.9.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Dashboard widget
 
@@ -55,6 +55,32 @@ For [Homepage](https://gethomepage.dev), the built-in `customapi` widget in your
 - If Homepage and PlateShelf share a Docker network, use the internal address for
   `url`, e.g. `http://plateshelf:8000/api/stats`. This also works if PlateShelf sits
   behind a sign-in at the proxy from the outside.
+
+## Running prints as a list
+
+`/api/printing` returns every running print as its own entry, suited to the Homepage widget
+`customapi` with `display: dynamic-list`:
+
+| Field | Meaning |
+|---|---|
+| `text` | “P2S: Benchy · 45 % · 32 min left”, as in the title bar |
+| `short` | “P2S: Benchy · 32 min”: without percent, long names shortened |
+| `progress` | Progress in % |
+| `printer`, `name`, `remaining_min` | Printer, project or file, remaining minutes |
+| `url` | Link to the project, e.g. `/p/12#history` |
+
+```yaml
+    widget:
+      type: customapi
+      url: http://<server>:8000/api/printing
+      display: dynamic-list
+      mappings:
+        items: items
+        name: short
+        label: progress
+        format: percent
+        target: http://<server>:8000{url}
+```
 
 ## API tokens
 
