@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v0.11.3/docs/en/usage.md) (v0.11.3). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v0.11.4/docs/en/usage.md) (v0.11.4). Changes made here are overwritten; please suggest them as a pull request.
 
 # Usage
 
