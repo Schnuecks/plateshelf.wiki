@@ -1,10 +1,10 @@
-> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v0.11.4/docs/de/printers.md) gespiegelt (v0.11.4). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v0.12.0/docs/de/printers.md) gespiegelt (v0.12.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Drucker und Druckverlauf
 
 [English](Printers) · **Deutsch** · [← Dokumentation](Dokumentation)
 
-![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v0.11.4/docs/screenshots/settings.png)
+![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v0.12.0/docs/screenshots/settings.png)
 
 ## Direktimport von Druckern
 
