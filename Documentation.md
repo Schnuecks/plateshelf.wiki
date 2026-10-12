@@ -1,8 +1,8 @@
-> This page is mirrored automatically from [`docs/en/README.md`](https://github.com/Schnuecks/plateshelf/blob/v0.13.3/docs/en/README.md) (v0.13.3). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/README.md`](https://github.com/Schnuecks/plateshelf/blob/v0.13.4/docs/en/README.md) (v0.13.4). Changes made here are overwritten; please suggest them as a pull request.
 
 # PlateShelf documentation
 
-**English** · [Deutsch](Dokumentation) · [← PlateShelf](https://github.com/Schnuecks/plateshelf/blob/v0.13.3/README.md)
+**English** · [Deutsch](Dokumentation) · [← PlateShelf](https://github.com/Schnuecks/plateshelf/blob/v0.13.4/README.md)
 
 - [Installation](Installation): requirements, quick start, updating, reverse proxy,
   data and backups
@@ -15,4 +15,4 @@
 - [Dashboard widget](Dashboard): key figures as JSON, e.g. for Homepage
 - [Development](Development): running locally, tests, translations, releases
 
-What changed in each version is listed in the [CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v0.13.3/CHANGELOG.md).
+What changed in each version is listed in the [CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v0.13.4/CHANGELOG.md).
