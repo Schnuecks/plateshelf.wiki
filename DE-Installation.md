@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/installation.md`](https://github.com/Schnuecks/plateshelf/blob/v0.14.1/docs/de/installation.md) gespiegelt (v0.14.1). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/installation.md`](https://github.com/Schnuecks/plateshelf/blob/v0.14.2/docs/de/installation.md) gespiegelt (v0.14.2). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Installation
 
@@ -39,7 +39,7 @@ docker compose pull && docker compose up -d
 Die Datenbank wird beim Start bei Bedarf automatisch auf den neuen Stand gebracht.
 Wenn sich das Format der 3D-Vorschau ändert, werden die Vorschauen danach einmal im
 Hintergrund neu erzeugt. Was sich in einer Version geändert hat, steht im
-[CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v0.14.1/CHANGELOG.md).
+[CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v0.14.2/CHANGELOG.md).
 Kommst du von einer Version vor 0.7 (auch unter dem alten Namen *Druckarchiv*), aktualisiere
 zuerst auf 0.7.7 und starte diese einmal.
 
