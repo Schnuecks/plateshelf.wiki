@@ -1,10 +1,10 @@
-> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v0.12.0/docs/de/printers.md) gespiegelt (v0.12.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v0.13.0/docs/de/printers.md) gespiegelt (v0.13.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Drucker und Druckverlauf
 
 [English](Printers) · **Deutsch** · [← Dokumentation](Dokumentation)
 
-![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v0.12.0/docs/screenshots/settings.png)
+![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v0.13.0/docs/screenshots/settings.png)
 
 ## Direktimport von Druckern
 
@@ -35,6 +35,10 @@ Hostname wie `drucker.local` oder `mini.fritz.box`, sofern PlateShelf ihn auflö
   Moonraker den PlateShelf-Rechner nicht unter `trusted_clients` führt. Den Schlüssel
   findest du in Mainsail oder Fluidd oder von einem vertrauenswürdigen Gerät aus unter
   `http://<drucker>:7125/access/api_key`.
+
+Der Punkt vor jedem Drucker in den Einstellungen zeigt alle paar Sekunden, ob er
+erreichbar ist. Kommt ein Drucker wieder, holt PlateShelf seine Dateien sofort.
+
 
 Zugangscodes und API-Schlüssel werden gespeichert, aber nie wieder angezeigt; lässt du
 das Feld beim Ändern leer, bleiben sie erhalten. Nach dem Speichern werden die Drucker

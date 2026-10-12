@@ -1,10 +1,10 @@
-> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v0.12.0/docs/en/printers.md) (v0.12.0). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v0.13.0/docs/en/printers.md) (v0.13.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Printers and print history
 
 **English** · [Deutsch](DE-Drucker) · [← Documentation](Documentation)
 
-![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v0.12.0/docs/screenshots/settings.png)
+![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v0.13.0/docs/screenshots/settings.png)
 
 ## Direct import from printers
 
@@ -34,6 +34,10 @@ container this does not always work for `.local` names).
   `http://192.0.2.21:7125`. An API key is only needed if Moonraker does not list the
   PlateShelf host under `trusted_clients`. You find the key in Mainsail or Fluidd, or
   via `http://<printer>:7125/access/api_key` from a trusted device.
+
+The dot in front of each printer in the settings shows every few seconds whether it is
+reachable. When a printer comes back, PlateShelf fetches its files right away.
+
 
 Access codes and API keys are stored but never shown again; leave the field empty when
 editing to keep them. After saving, the printers are queried right away and the result
