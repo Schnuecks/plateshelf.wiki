@@ -1,1 +1,1 @@
-[PlateShelf on GitHub](https://github.com/Schnuecks/plateshelf) · v0.14.3
+[PlateShelf on GitHub](https://github.com/Schnuecks/plateshelf) · v0.15.0

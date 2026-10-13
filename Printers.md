@@ -1,10 +1,10 @@
-> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v0.14.3/docs/en/printers.md) (v0.14.3). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v0.15.0/docs/en/printers.md) (v0.15.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Printers and print history
 
 **English** · [Deutsch](DE-Drucker) · [← Documentation](Documentation)
 
-![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v0.14.3/docs/screenshots/settings.png)
+![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v0.15.0/docs/screenshots/settings.png)
 
 ## Direct import from printers
 
@@ -104,7 +104,11 @@ plates, the plate the printer reported counts. “Partly printed” lists the pr
 plates are still missing.
 
 A running print appears in the top bar with printer, project, progress and remaining
-time, and on the project's card in the overview; the top bar refreshes every 30 seconds.
+time, on the project's card in the overview and in the browser tab title; everything
+refreshes every 15 seconds. With several prints running, the top bar shows the one that
+finishes next; “+2” opens a list of all of them. If the same project prints on several
+printers, its card shows for example “Printing 2× 80 % / 20 %”. Printers are queried at the
+same time, so one that is switched off doesn't hold up the others.
 Bambu and Prusa report the remaining time themselves, for Klipper it is estimated from the
 progress so far.
 
