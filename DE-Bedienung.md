@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v0.15.3/docs/de/usage.md) gespiegelt (v0.15.3). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v0.15.4/docs/de/usage.md) gespiegelt (v0.15.4). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Bedienung
 
