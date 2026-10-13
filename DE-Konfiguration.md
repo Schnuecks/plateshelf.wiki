@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/configuration.md`](https://github.com/Schnuecks/plateshelf/blob/v0.16.2/docs/de/configuration.md) gespiegelt (v0.16.2). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/configuration.md`](https://github.com/Schnuecks/plateshelf/blob/v0.16.3/docs/de/configuration.md) gespiegelt (v0.16.3). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Konfiguration
 
