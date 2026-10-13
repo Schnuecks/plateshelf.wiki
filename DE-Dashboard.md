@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/dashboard.md`](https://github.com/Schnuecks/plateshelf/blob/v0.15.1/docs/de/dashboard.md) gespiegelt (v0.15.1). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/dashboard.md`](https://github.com/Schnuecks/plateshelf/blob/v0.15.2/docs/de/dashboard.md) gespiegelt (v0.15.2). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Dashboard-Widget
 
