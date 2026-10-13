@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/v0.15.5/docs/en/development.md) (v0.15.5). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/v0.16.0/docs/en/development.md) (v0.16.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Development
 
@@ -52,6 +52,12 @@ are usually needed. For bugs, open “Settings” → “Diagnostics” in Plate
 and paste the text into the issue. It lists version, platform, library figures, printer
 types with their last result, which settings are set and the latest warnings, without
 credentials, IP addresses, host names or printer names.
+
+If a printer is not recognised correctly (status, progress or project wrong), also attach the
+file from “Download as file”. Besides the text it contains the last 500 log lines and, for each
+printer, the result of the last sync, the file list on the printer and the last answer to the
+status query. Credentials, serial numbers, addresses and printer names are removed (printers are
+called “printer 1” etc.); file names stay. The answers are only kept in memory, nothing is sent.
 
 ## Tests, builds and releases
 
