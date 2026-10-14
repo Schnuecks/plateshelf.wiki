@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/installation.md`](https://github.com/Schnuecks/plateshelf/blob/v0.17.0/docs/en/installation.md) (v0.17.0). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/installation.md`](https://github.com/Schnuecks/plateshelf/blob/v0.17.1/docs/en/installation.md) (v0.17.1). Changes made here are overwritten; please suggest them as a pull request.
 
 # Installation
 
@@ -39,7 +39,7 @@ docker compose pull && docker compose up -d
 
 The database is upgraded automatically on startup if needed. If the format of the 3D
 preview changes, the previews are rebuilt once in the background. What changed in each
-version is listed in the [CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v0.17.0/CHANGELOG.md). Coming from a version before 0.7
+version is listed in the [CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v0.17.1/CHANGELOG.md). Coming from a version before 0.7
 (including the old name *Druckarchiv*), update to 0.7.7 first and start it once.
 
 ## Behind a reverse proxy
@@ -55,12 +55,13 @@ settings. An example for Traefik (instead of `ports:` in the `compose.yaml`):
 ```
 
 PlateShelf takes the visitor's address (for the sign-in lock and the log) from
-`X-Forwarded-For`, but only from proxies listed in `FORWARDED_ALLOW_IPS`. The default covers
-local and private networks, so a proxy in the same Docker network works without changes.
-For a tighter setup, set it to the proxy's own address, e.g. `FORWARDED_ALLOW_IPS=172.20.0.5`.
-Without a reverse proxy and with the port open to your network, set
-`FORWARDED_ALLOW_IPS=127.0.0.1`: otherwise any device in your network could send a made-up
-address.
+`X-Forwarded-For`, but only from proxies listed in `FORWARDED_ALLOW_IPS`. The supplied
+`compose.yaml` publishes port 8000 directly and therefore sets `FORWARDED_ALLOW_IPS=127.0.0.1`:
+otherwise any device in your network could send a made-up address. **With a reverse proxy in
+front, set its address in `.env`**, e.g. `FORWARDED_ALLOW_IPS=172.20.0.5`, or its Docker
+network, e.g. `172.20.0.0/16`; otherwise every visitor appears with the proxy's address and
+one person's failed attempts lock out everybody. Without that line in your own compose file,
+the image trusts all local and private networks. Never use `*`.
 
 ## Data and backups
 

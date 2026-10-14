@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/configuration.md`](https://github.com/Schnuecks/plateshelf/blob/v0.17.0/docs/de/configuration.md) gespiegelt (v0.17.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/configuration.md`](https://github.com/Schnuecks/plateshelf/blob/v0.17.1/docs/de/configuration.md) gespiegelt (v0.17.1). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Konfiguration
 
@@ -20,7 +20,7 @@ weiter.
 | `LIBRARY` | `./library` | Ordner mit den `.gcode.3mf`-, `.gcode`- und `.bgcode`-Dateien |
 | `DATA` | `./data` | Ordner für Datenbank, Vorschaubilder und 3D-Vorschauen |
 | `LOG_LEVEL` | INFO | Ausführlichkeit der Protokolle (`docker compose logs`): `DEBUG`, `INFO` oder `WARNING` |
-| `FORWARDED_ALLOW_IPS` | lokale und private Netze | Reverse Proxys, deren `X-Forwarded-For` vertraut wird, siehe [Installation](DE-Installation#hinter-einem-reverse-proxy) |
+| `FORWARDED_ALLOW_IPS` | `127.0.0.1` (`compose.yaml`; Image: lokale und private Netze) | Reverse Proxys, deren `X-Forwarded-For` vertraut wird, siehe [Installation](DE-Installation#hinter-einem-reverse-proxy) |
 
 **Bibliothek**
 
