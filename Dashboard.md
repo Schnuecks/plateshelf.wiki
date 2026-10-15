@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/dashboard.md`](https://github.com/Schnuecks/plateshelf/blob/v0.17.2/docs/en/dashboard.md) (v0.17.2). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/dashboard.md`](https://github.com/Schnuecks/plateshelf/blob/v0.17.3/docs/en/dashboard.md) (v0.17.3). Changes made here are overwritten; please suggest them as a pull request.
 
 # Dashboard widget
 
