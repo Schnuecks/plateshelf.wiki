@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/v0.18.0/docs/en/development.md) (v0.18.0). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.0/docs/en/development.md) (v1.0.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Development
 
@@ -77,8 +77,8 @@ called “printer 1” etc.); file names stay. The answers are only kept in memo
      ```
 
   3. GitHub Actions tests, builds the image for all platforms and publishes it as
-     `1.2.3`, `1.2` and `latest`. Older versions are then removed; the last five releases
-     are kept.
+     `1.2.3`, `1.2`, `1` and `latest`, and creates the GitHub release with the notes from
+     the changelog. Older versions are then removed; the last five releases are kept.
 
 - Dependabot (`.github/dependabot.yml`) checks Python packages, GitHub Actions and the
   base image weekly and proposes updates as pull requests. Known vulnerabilities are

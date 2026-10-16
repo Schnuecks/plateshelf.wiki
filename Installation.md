@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/installation.md`](https://github.com/Schnuecks/plateshelf/blob/v0.18.0/docs/en/installation.md) (v0.18.0). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/installation.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.0/docs/en/installation.md) (v1.0.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Installation
 
@@ -37,9 +37,12 @@ to open database file”.
 docker compose pull && docker compose up -d
 ```
 
+To stay on version 1 and skip a future major version with manual steps, use the image tag
+`:1` instead of `:latest` (`PLATESHELF_IMAGE=ghcr.io/schnuecks/plateshelf:1` in `.env`).
+
 The database is upgraded automatically on startup if needed. If the format of the 3D
 preview changes, the previews are rebuilt once in the background. What changed in each
-version is listed in the [CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v0.18.0/CHANGELOG.md). Coming from a version before 0.7
+version is listed in the [CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v1.0.0/CHANGELOG.md). Coming from a version before 0.7
 (including the old name *Druckarchiv*), update to 0.7.7 first and start it once.
 
 ## Behind a reverse proxy
