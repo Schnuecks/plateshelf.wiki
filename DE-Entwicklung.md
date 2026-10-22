@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/development.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.1/docs/de/development.md) gespiegelt (v1.0.1). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/development.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.2/docs/de/development.md) gespiegelt (v1.0.2). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Entwicklung
 
@@ -14,11 +14,6 @@ python -m pytest -q                        # Tests ausführen
 python tools/make_sample.py ./library      # Beispieldateien erzeugen
 LIBRARY_DIR=./library DATA_DIR=./data uvicorn app.main:app --reload
 ```
-
-`python tools/make_screenshots.py` erzeugt die Screenshots für README und Dokumentation neu.
-`python tools/load_test.py 2000` legt eine Bibliothek mit 2000 Dateien an und misst
-Einlesen und die wichtigsten Seiten. `python tools/make_icons.py` erzeugt die Symbole für
-den Homescreen aus `app/static/logo.svg`.
 
 Zusätzlich gibt es einen Browsertest, der alle Seiten und die 3D-Vorschau in Chromium
 öffnet. Er schlägt fehl bei jedem JavaScript-Fehler, bei jeder Anfrage an einen fremden

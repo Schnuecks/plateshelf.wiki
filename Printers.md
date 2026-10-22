@@ -1,10 +1,10 @@
-> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.1/docs/en/printers.md) (v1.0.1). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.2/docs/en/printers.md) (v1.0.2). Changes made here are overwritten; please suggest them as a pull request.
 
 # Printers and print history
 
 **English** · [Deutsch](DE-Drucker) · [← Documentation](Documentation)
 
-![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v1.0.1/docs/screenshots/settings.png)
+![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v1.0.2/docs/screenshots/settings.png)
 
 ## Direct import from printers
 

@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.1/docs/de/usage.md) gespiegelt (v1.0.1). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.2/docs/de/usage.md) gespiegelt (v1.0.2). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Bedienung
 
@@ -97,6 +97,8 @@ von oben, in den Filamentfarben, auf einer Platte in der Größe des Druckers.
 Eine geslicte Datei enthält kein 3D-Modell mehr, sondern den fertigen G-Code. Die
 3D-Vorschau zeigt deshalb die tatsächlichen Druckbahnen, ähnlich wie dein Slicer.
 Linientypen erkennt sie bei Bambu Studio, OrcaSlicer, PrusaSlicer und Cura.
+
+![Dieselbe Vase eingefärbt nach Filament, Linientyp, Geschwindigkeit und Fluss](https://github.com/Schnuecks/plateshelf/raw/v1.0.2/docs/screenshots/preview-colour-modes.gif)
 
 **Einfärbung**
 

@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.1/docs/en/development.md) (v1.0.1). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.2/docs/en/development.md) (v1.0.2). Changes made here are overwritten; please suggest them as a pull request.
 
 # Development
 
@@ -25,11 +25,6 @@ pip install -r requirements-browser.txt
 python -m playwright install chromium
 python -m pytest -q tests/test_browser.py
 ```
-
-`python tools/make_screenshots.py` recreates the screenshots in the README and docs.
-`python tools/load_test.py 2000` builds a library with 2000 files and times reading and
-the main pages. `python tools/make_icons.py` renders the home screen icons from
-`app/static/logo.svg`.
 
 ## Translations
 

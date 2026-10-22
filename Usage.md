@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.1/docs/en/usage.md) (v1.0.1). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.2/docs/en/usage.md) (v1.0.2). Changes made here are overwritten; please suggest them as a pull request.
 
 # Usage
 
@@ -92,6 +92,8 @@ and from above, in the filament colours, on a plate the size of the printer.
 A sliced file no longer contains a 3D model but the finished G-code. The 3D preview
 therefore shows the actual toolpaths, similar to your slicer. Line types are recognised
 for Bambu Studio, OrcaSlicer, PrusaSlicer and Cura.
+
+![The same vase coloured by filament, line type, speed and flow](https://github.com/Schnuecks/plateshelf/raw/v1.0.2/docs/screenshots/preview-colour-modes.gif)
 
 **Colouring**
 
