@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.2/docs/en/usage.md) (v1.0.2). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.1.0/docs/en/usage.md) (v1.1.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Usage
 
@@ -93,7 +93,7 @@ A sliced file no longer contains a 3D model but the finished G-code. The 3D prev
 therefore shows the actual toolpaths, similar to your slicer. Line types are recognised
 for Bambu Studio, OrcaSlicer, PrusaSlicer and Cura.
 
-![The same vase coloured by filament, line type, speed and flow](https://github.com/Schnuecks/plateshelf/raw/v1.0.2/docs/screenshots/preview-colour-modes.gif)
+![The same vase coloured by filament, line type, speed and flow](https://github.com/Schnuecks/plateshelf/raw/v1.1.0/docs/screenshots/preview-colour-modes.gif)
 
 **Colouring**
 
@@ -203,16 +203,30 @@ library. Right after deleting, you can take it back with “Undo”.
 - Items are deleted permanently after `TRASH_DAYS` days (default 30). With
   `TRASH_DAYS=0` they stay until you delete them yourself.
 
-## Language and theme
+## Language, style and theme
 
 In the top right of the title bar you choose the language (globe with a code such as
-“EN”) and the theme: clicking the icon switches between system, light and dark. Both
-apply per browser, so everyone in the household can have their own setting. Numbers,
+“EN”), the style (palette) and the theme: clicking the sun or moon switches between
+system, light and dark. All three apply per browser, so everyone in the household can
+have their own setting. Numbers,
 amounts and dates follow the selected language.
 
 Without a choice, `DEFAULT_LANGUAGE` and `DEFAULT_THEME` from the `.env` apply. If no
 language is set there either, the browser language is used, and English if that isn’t
 one of the six.
+
+### Styles
+
+Besides the classic look there are four styles, each in light and dark:
+
+- **Candy:** bold outlines, hard shadows and candy colours.
+- **Workbench:** a pegboard with stencil lettering, label tape for tags and hazard stripes.
+- **Blueprint:** a technical drawing with grid paper, dimension lines and a title block on
+  every project.
+- **Pinboard:** cork with the prints as polaroids, handwritten captions and sticky notes.
+
+Admins set the style for all browsers under **Settings → Style**. In the palette menu,
+everyone can pick a different one for their browser or go back to the default.
 
 ## On the home screen
 

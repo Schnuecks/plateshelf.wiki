@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/configuration.md`](https://github.com/Schnuecks/plateshelf/blob/v1.0.2/docs/en/configuration.md) (v1.0.2). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/configuration.md`](https://github.com/Schnuecks/plateshelf/blob/v1.1.0/docs/en/configuration.md) (v1.1.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Configuration
 
