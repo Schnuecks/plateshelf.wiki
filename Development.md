@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/v1.1.1/docs/en/development.md) (v1.1.1). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/development.md`](https://github.com/Schnuecks/plateshelf/blob/v1.2.0/docs/en/development.md) (v1.2.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Development
 
@@ -62,6 +62,9 @@ called “printer 1” etc.); file names stay. The answers are only kept in memo
 - Trivy then scans the image for known vulnerabilities. Critical and high ones that
   already have a fix are listed; the build only fails on critical ones, so a fresh “high”
   in the base image does not block a release until Debian has shipped the fix.
+- Pull requests that only change documentation skip the tests, browser test and image build.
+  The same applies to a further push to a pull request that only changes documentation (for
+  example the version in `CHANGELOG.md`), as long as the run for the previous state succeeded.
 - A release is created by a version tag:
 
   1. Add the changes to `CHANGELOG.md` under the new version number.
