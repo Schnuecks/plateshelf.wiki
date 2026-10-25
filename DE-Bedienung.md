@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.2.0/docs/de/usage.md) gespiegelt (v1.2.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.2.1/docs/de/usage.md) gespiegelt (v1.2.1). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Bedienung
 
@@ -36,6 +36,13 @@ So entstehen Projekte:
 Exportierst du Platten einzeln, enthält jede Datei zusätzlich die Vorschaubilder aller
 anderen Platten. Liegt eine Platte in einer anderen Datei des Projekts geslict vor, wird
 ihre Vorschau nicht doppelt angezeigt.
+
+**Neu geslicte Platten:** Ist dieselbe Platte in mehreren Dateien eines Projekts geslict, etwa
+weil du später alle Platten noch einmal exportiert hast, zeigt die Plattenleiste die Fassungen
+nebeneinander mit Datum und Schichthöhe. Fassungen, die praktisch gleich geslict sind (gleiche
+Schichthöhe und Filamente, Druckzeit und Gewicht höchstens 5 % anders), erscheinen nur einmal,
+bevorzugt die gedruckte. Druckzeit, Filament und Kosten des Projekts zählen jede Platte einmal,
+mit ihrer neuesten Fassung.
 
 **Doppelte Dateien:** Liegt genau dieselbe Datei mehrfach in der Bibliothek, sagt das die
 Projektseite unter dem Dateinamen und verlinkt die anderen Kopien. Das hilft beim Aufräumen,
@@ -98,7 +105,7 @@ Eine geslicte Datei enthält kein 3D-Modell mehr, sondern den fertigen G-Code. D
 3D-Vorschau zeigt deshalb die tatsächlichen Druckbahnen, ähnlich wie dein Slicer.
 Linientypen erkennt sie bei Bambu Studio, OrcaSlicer, PrusaSlicer und Cura.
 
-![Dieselbe Vase eingefärbt nach Filament, Linientyp, Geschwindigkeit und Fluss](https://github.com/Schnuecks/plateshelf/raw/v1.2.0/docs/screenshots/preview-colour-modes.gif)
+![Dieselbe Vase eingefärbt nach Filament, Linientyp, Geschwindigkeit und Fluss](https://github.com/Schnuecks/plateshelf/raw/v1.2.1/docs/screenshots/preview-colour-modes.gif)
 
 **Einfärbung**
 

@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.2.0/docs/en/usage.md) (v1.2.0). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.2.1/docs/en/usage.md) (v1.2.1). Changes made here are overwritten; please suggest them as a pull request.
 
 # Usage
 
@@ -34,6 +34,13 @@ This is how projects are formed:
 If you export plates individually, each file also contains the preview images of all
 other plates. If a plate is available sliced in another file of the project, its
 preview is not shown twice.
+
+**Plates sliced again:** if the same plate is sliced in several files of a project, for
+example because you exported all plates again later, the plate bar shows the versions side
+by side with date and layer height. Versions that are practically the same slice (same layer
+height and filaments, print time and weight within 5 %) appear only once, preferably the one
+that was printed. Print time, filament and costs of the project count every plate once,
+with its latest slice.
 
 **Duplicate files:** if exactly the same file lies in the library more than once, the
 project page says so under the file name and links to the other copies. That helps when
@@ -93,7 +100,7 @@ A sliced file no longer contains a 3D model but the finished G-code. The 3D prev
 therefore shows the actual toolpaths, similar to your slicer. Line types are recognised
 for Bambu Studio, OrcaSlicer, PrusaSlicer and Cura.
 
-![The same vase coloured by filament, line type, speed and flow](https://github.com/Schnuecks/plateshelf/raw/v1.2.0/docs/screenshots/preview-colour-modes.gif)
+![The same vase coloured by filament, line type, speed and flow](https://github.com/Schnuecks/plateshelf/raw/v1.2.1/docs/screenshots/preview-colour-modes.gif)
 
 **Colouring**
 
