@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/configuration.md`](https://github.com/Schnuecks/plateshelf/blob/v1.3.0/docs/en/configuration.md) (v1.3.0). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/configuration.md`](https://github.com/Schnuecks/plateshelf/blob/v1.4.0/docs/en/configuration.md) (v1.4.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Configuration
 
@@ -44,6 +44,7 @@ All settings live in the `.env`. The `compose.yaml` passes them to the container
 | `PRINTER_IMPORT_DIR` | From printer | Target folder for imported prints in the library |
 | `PRINT_HISTORY` | – | `true` or `false` fixes the print history; unset, the switch in the settings applies (default on) |
 | `PRINT_HISTORY_INTERVAL` | 60 | Seconds between two queries of Klipper, Prusa and OctoPrint printers |
+| `PRINT_SEND` | – | `true` or `false` fixes “Print” for Bambu Lab printers; unset, the switch in the settings applies (default off) |
 
 **Interface**
 
