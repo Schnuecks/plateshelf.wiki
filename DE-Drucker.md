@@ -1,10 +1,10 @@
-> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.4.0/docs/de/printers.md) gespiegelt (v1.4.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.5.0/docs/de/printers.md) gespiegelt (v1.5.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Drucker und Druckverlauf
 
 [English](Printers) · **Deutsch** · [← Dokumentation](Dokumentation)
 
-![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v1.4.0/docs/screenshots/settings.png)
+![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v1.5.0/docs/screenshots/settings.png)
 
 ## Direktimport von Druckern
 
@@ -141,6 +141,14 @@ PlateShelf hoch: Drucke der letzten 30 Tage werden ihr dann über Projektname un
 zugeordnet. Das passiert erst eine halbe Stunde nach dem Start, damit eine Datei, die der
 Drucker selbst bereitstellt, immer Vorrang hat. Der Verlauf markiert solche Drucke mit „Keine
 Datei“ und erklärt das über der Liste.
+
+**Filament je Druck (Bambu Lab):** Beim Start eines Drucks meldet der Drucker, welche AMS-Spule
+(oder die externe Spule) jedes Filament der geslicten Datei nutzt. PlateShelf merkt sich Material
+und Farbe dieser Spulen beim Druck. Eine Datei, die einmal in Weiß und einmal in Schwarz gedruckt
+wurde, zeigt deshalb beides: als Farbpunkte neben jedem Druck und im Filament-Kasten des Projekts
+unter „Gedruckt“ mit dem Gewicht je Farbe. „Benötigt für alle Platten“ darunter ist das Filament
+aus den Dateien. Andere Drucker melden ihre Spulen nicht; ihre Drucke zählen mit dem Filament aus
+der Datei.
 
 **Von Hand zuordnen:** „Zuordnen“ neben einem Druck im Verlauf oder auf der Projektseite öffnet
 eine Seite, auf der du die Datei wählst, aus der er stammt (oder „Keine Datei“). Vorgeschlagen
