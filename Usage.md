@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.6.1/docs/en/usage.md) (v1.6.1). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.7.0/docs/en/usage.md) (v1.7.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Usage
 
@@ -100,7 +100,7 @@ A sliced file no longer contains a 3D model but the finished G-code. The 3D prev
 therefore shows the actual toolpaths, similar to your slicer. Line types are recognised
 for Bambu Studio, OrcaSlicer, PrusaSlicer and Cura.
 
-![The same vase coloured by filament, line type, speed and flow](https://github.com/Schnuecks/plateshelf/raw/v1.6.1/docs/screenshots/preview-colour-modes.gif)
+![The same vase coloured by filament, line type, speed and flow](https://github.com/Schnuecks/plateshelf/raw/v1.7.0/docs/screenshots/preview-colour-modes.gif)
 
 **Colouring**
 
@@ -120,6 +120,22 @@ for Bambu Studio, OrcaSlicer, PrusaSlicer and Cura.
 - Playback lets the print head trace the toolpaths layer by layer (▶ or space bar,
   speed 1×, 10× or 50×). “Position in layer” moves to any point of a layer by hand.
 - The left and right arrow keys switch between the plates of a project.
+
+**Where is the print right now?**
+
+While a print is running, the project page shows a box with the printer, the progress and a
+“Watch live in 3D” button; the percentage in the print history is a link as well. Both open
+the 3D preview of the printed plate at the point the printer has reached, with
+the nozzle marking the spot, and follow the print every 15 seconds. Once you move the layer
+slider yourself, the preview stays there; “Go to current position” jumps back.
+
+- Klipper and OctoPrint report how far they have read the G-code file, so the position is
+  quite exact.
+- Bambu Lab printers report the current layer; the position within the layer is estimated.
+- PrusaLink reports a time-based percentage, so the position is only approximate.
+
+The link only appears when the print is matched to a file and the plate is known. It can be
+switched off under Settings › Print history (“Show the live position of running prints”).
 
 **View**
 

@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.6.1/docs/de/usage.md) gespiegelt (v1.6.1). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.7.0/docs/de/usage.md) gespiegelt (v1.7.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Bedienung
 
@@ -105,7 +105,7 @@ Eine geslicte Datei enthält kein 3D-Modell mehr, sondern den fertigen G-Code. D
 3D-Vorschau zeigt deshalb die tatsächlichen Druckbahnen, ähnlich wie dein Slicer.
 Linientypen erkennt sie bei Bambu Studio, OrcaSlicer, PrusaSlicer und Cura.
 
-![Dieselbe Vase eingefärbt nach Filament, Linientyp, Geschwindigkeit und Fluss](https://github.com/Schnuecks/plateshelf/raw/v1.6.1/docs/screenshots/preview-colour-modes.gif)
+![Dieselbe Vase eingefärbt nach Filament, Linientyp, Geschwindigkeit und Fluss](https://github.com/Schnuecks/plateshelf/raw/v1.7.0/docs/screenshots/preview-colour-modes.gif)
 
 **Einfärbung**
 
@@ -126,6 +126,25 @@ Linientypen erkennt sie bei Bambu Studio, OrcaSlicer, PrusaSlicer und Cura.
   Leertaste, Tempo 1×, 10× oder 50×). Mit „Position in der Schicht“ steuerst du jede
   Stelle einer Schicht von Hand an.
 - Pfeiltasten links und rechts wechseln zwischen den Platten eines Projekts.
+
+**Wo ist der Druck gerade?**
+
+Während ein Druck läuft, zeigt die Projektseite oben einen Kasten mit Drucker, Fortschritt
+und dem Knopf „Live in 3D ansehen“; auch die Prozentangabe im Druckverlauf ist ein Link.
+Beides öffnet die 3D-Vorschau der gedruckten Platte an der Stelle, die der Drucker
+erreicht hat; die Düse markiert den Punkt. Die Vorschau folgt dem Druck alle 15 Sekunden.
+Verschiebst du den Schichtregler selbst, bleibt sie dort stehen; „Zur aktuellen Stelle“
+springt zurück.
+
+- Klipper und OctoPrint melden, wie weit sie die G-Code-Datei gelesen haben. Die Stelle
+  ist damit recht genau.
+- Bambu-Lab-Drucker melden die aktuelle Schicht; die Stelle innerhalb der Schicht ist
+  geschätzt.
+- PrusaLink meldet einen zeitbasierten Prozentwert, die Stelle ist dort nur ungefähr.
+
+Der Link erscheint nur, wenn der Druck einer Datei zugeordnet und die Platte bekannt ist.
+Abschalten lässt sich das unter Einstellungen › Druckverlauf („Live-Position laufender
+Drucke zeigen“).
 
 **Ansicht**
 
