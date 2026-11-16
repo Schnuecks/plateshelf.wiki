@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/installation.md`](https://github.com/Schnuecks/plateshelf/blob/v1.7.0/docs/de/installation.md) gespiegelt (v1.7.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/installation.md`](https://github.com/Schnuecks/plateshelf/blob/v1.7.1/docs/de/installation.md) gespiegelt (v1.7.1). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Installation
 
@@ -43,7 +43,7 @@ auszulassen, statt `:latest` den Image-Tag `:1` verwenden
 Die Datenbank wird beim Start bei Bedarf automatisch auf den neuen Stand gebracht.
 Wenn sich das Format der 3D-Vorschau ändert, werden die Vorschauen danach einmal im
 Hintergrund neu erzeugt. Was sich in einer Version geändert hat, steht im
-[CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v1.7.0/CHANGELOG.md).
+[CHANGELOG](https://github.com/Schnuecks/plateshelf/blob/v1.7.1/CHANGELOG.md).
 Kommst du von einer Version vor 0.7 (auch unter dem alten Namen *Druckarchiv*), aktualisiere
 zuerst auf 0.7.7 und starte diese einmal.
 
