@@ -1,10 +1,10 @@
-> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.8.1/docs/en/printers.md) (v1.8.1). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.9.0/docs/en/printers.md) (v1.9.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Printers and print history
 
 **English** · [Deutsch](DE-Drucker) · [← Documentation](Documentation)
 
-![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v1.8.1/docs/screenshots/settings.png)
+![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v1.9.0/docs/screenshots/settings.png)
 
 ## Direct import from printers
 
@@ -166,6 +166,12 @@ notes a single print.
 Test prints and the like can be removed from the history with “×”, on the history page
 or the project page. They no longer count, and if such a print had set the project to
 “Printed” and no other finished print remains, the status is reset.
+
+Several prints at once: on the history page, select them with the checkboxes on the left; the
+checkbox in the table header selects all prints shown. “Remove from history” in the bar at the
+bottom removes the selection after a confirmation. The filters above the table show only the
+prints of one printer or with one status, e.g. all prints of a test printer or all cancelled
+ones. The page shows the newest 100 prints first; “Show more prints” loads the next ones.
 
 The history can be switched off under “Settings” → “Print history”, e.g. if a Bambu
 printer should not get an additional MQTT connection. `PRINT_HISTORY=true` or `false` in

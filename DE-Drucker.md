@@ -1,10 +1,10 @@
-> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.8.1/docs/de/printers.md) gespiegelt (v1.8.1). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.9.0/docs/de/printers.md) gespiegelt (v1.9.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Drucker und Druckverlauf
 
 [English](Printers) · **Deutsch** · [← Dokumentation](Dokumentation)
 
-![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v1.8.1/docs/screenshots/settings.png)
+![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v1.9.0/docs/screenshots/settings.png)
 
 ## Direktimport von Druckern
 
@@ -174,6 +174,13 @@ Testdrucke und Ähnliches entfernst du mit „×“ aus dem Verlauf, auf der Ver
 oder der Projektseite. Sie zählen dann nicht mehr mit; hatte so ein Druck das Projekt
 auf „Gedruckt“ gesetzt und bleibt kein anderer fertiger Druck übrig, wird der Status
 zurückgesetzt.
+
+Mehrere Drucke auf einmal: Auf der Verlaufsseite wählst du sie mit den Kästchen links aus,
+das Kästchen im Tabellenkopf wählt alle angezeigten Drucke. „Aus dem Verlauf entfernen“ in
+der Leiste unten entfernt die Auswahl nach einer Rückfrage. Mit den Filtern über der Tabelle
+zeigst du nur die Drucke eines Druckers oder mit einem Status, etwa alle Drucke eines
+Testdruckers oder alle abgebrochenen. Die Seite zeigt zuerst die neuesten 100 Drucke,
+„Weitere Drucke anzeigen“ lädt die nächsten.
 
 Abschalten lässt sich der Verlauf unter „Einstellungen“ → „Druckverlauf“, etwa wenn ein
 Bambu-Drucker keine zusätzliche MQTT-Verbindung bekommen soll. `PRINT_HISTORY=true` oder
