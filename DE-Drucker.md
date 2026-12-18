@@ -1,10 +1,10 @@
-> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.9.0/docs/de/printers.md) gespiegelt (v1.9.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.10.0/docs/de/printers.md) gespiegelt (v1.10.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Drucker und Druckverlauf
 
 [English](Printers) · **Deutsch** · [← Dokumentation](Dokumentation)
 
-![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v1.9.0/docs/screenshots/settings.png)
+![Einstellungen mit Druckern dreier Typen](https://github.com/Schnuecks/plateshelf/raw/v1.10.0/docs/screenshots/settings.png)
 
 ## Direktimport von Druckern
 
@@ -181,6 +181,11 @@ der Leiste unten entfernt die Auswahl nach einer Rückfrage. Mit den Filtern üb
 zeigst du nur die Drucke eines Druckers oder mit einem Status, etwa alle Drucke eines
 Testdruckers oder alle abgebrochenen. Die Seite zeigt zuerst die neuesten 100 Drucke,
 „Weitere Drucke anzeigen“ lädt die nächsten.
+
+Aus dem Verlauf entfernte Drucke landen nicht im Papierkorb und lassen sich in der Oberfläche
+nicht wieder in den Verlauf holen. PlateShelf behält sie unsichtbar in der Datenbank, damit
+Klipper, OctoPrint und PrusaLink sie bei der nächsten Abfrage nicht neu in den Verlauf
+eintragen.
 
 Abschalten lässt sich der Verlauf unter „Einstellungen“ → „Druckverlauf“, etwa wenn ein
 Bambu-Drucker keine zusätzliche MQTT-Verbindung bekommen soll. `PRINT_HISTORY=true` oder

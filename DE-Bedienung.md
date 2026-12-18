@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.9.0/docs/de/usage.md) gespiegelt (v1.9.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.10.0/docs/de/usage.md) gespiegelt (v1.10.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Bedienung
 
@@ -105,7 +105,7 @@ Eine geslicte Datei enthält kein 3D-Modell mehr, sondern den fertigen G-Code. D
 3D-Vorschau zeigt deshalb die tatsächlichen Druckbahnen, ähnlich wie dein Slicer.
 Linientypen erkennt sie bei Bambu Studio, OrcaSlicer, PrusaSlicer und Cura.
 
-![Dieselbe Vase eingefärbt nach Filament, Linientyp, Geschwindigkeit und Fluss](https://github.com/Schnuecks/plateshelf/raw/v1.9.0/docs/screenshots/preview-colour-modes.gif)
+![Dieselbe Vase eingefärbt nach Filament, Linientyp, Geschwindigkeit und Fluss](https://github.com/Schnuecks/plateshelf/raw/v1.10.0/docs/screenshots/preview-colour-modes.gif)
 
 **Einfärbung**
 
@@ -173,6 +173,13 @@ Die angezeigten Kosten setzen sich aus Material und Strom zusammen. Beides rechn
 PlateShelf bei jedem Aufruf mit den aktuellen Einstellungen: Änderst du einen Preis oder die
 Leistung eines Druckers, stimmen sofort alle Projekte, die Statistik und die API, auch für
 Drucke von vor Monaten.
+
+**Währung:** Unter „Einstellungen“ → „Kosten“ stellst du das Währungssymbol oder -kürzel ein
+(höchstens 8 Zeichen). Bei einer frischen Installation wählt PlateShelf einmalig einen
+Startwert anhand der Container-Zeitzone (`TZ`) oder der Region des ersten Browsers (sonst €);
+bestehende Installationen behalten €. Die Einstellung gilt für alle Preiseingaben und
+Kostenanzeigen; vorhandene Zahlen werden nicht umgerechnet. Die Position des Symbols folgt
+der Oberflächensprache.
 
 ### Material
 

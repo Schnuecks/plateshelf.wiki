@@ -1,4 +1,4 @@
-> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.9.0/docs/en/usage.md) (v1.9.0). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/usage.md`](https://github.com/Schnuecks/plateshelf/blob/v1.10.0/docs/en/usage.md) (v1.10.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Usage
 
@@ -100,7 +100,7 @@ A sliced file no longer contains a 3D model but the finished G-code. The 3D prev
 therefore shows the actual toolpaths, similar to your slicer. Line types are recognised
 for Bambu Studio, OrcaSlicer, PrusaSlicer and Cura.
 
-![The same vase coloured by filament, line type, speed and flow](https://github.com/Schnuecks/plateshelf/raw/v1.9.0/docs/screenshots/preview-colour-modes.gif)
+![The same vase coloured by filament, line type, speed and flow](https://github.com/Schnuecks/plateshelf/raw/v1.10.0/docs/screenshots/preview-colour-modes.gif)
 
 **Colouring**
 
@@ -162,6 +162,12 @@ display that still runs smoothly. No internet connection is required.
 The costs shown consist of material and electricity. Both are calculated whenever a page
 is shown, from the current settings: if you change a price or a printer's power, all
 projects, the statistics and the API follow right away, including prints from months ago.
+
+**Currency:** under “Settings” → “Costs” you can set the currency symbol or code (up to
+8 characters). On a fresh installation PlateShelf picks an initial currency once from the
+container timezone (`TZ`) or the first browser's locale region (falling back to €), while
+existing installations keep €. It applies to all price fields and cost displays; existing
+numbers are not converted. The symbol's position follows the interface language.
 
 ### Material
 

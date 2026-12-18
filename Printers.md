@@ -1,10 +1,10 @@
-> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.9.0/docs/en/printers.md) (v1.9.0). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.10.0/docs/en/printers.md) (v1.10.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Printers and print history
 
 **English** · [Deutsch](DE-Drucker) · [← Documentation](Documentation)
 
-![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v1.9.0/docs/screenshots/settings.png)
+![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v1.10.0/docs/screenshots/settings.png)
 
 ## Direct import from printers
 
@@ -172,6 +172,10 @@ checkbox in the table header selects all prints shown. “Remove from history”
 bottom removes the selection after a confirmation. The filters above the table show only the
 prints of one printer or with one status, e.g. all prints of a test printer or all cancelled
 ones. The page shows the newest 100 prints first; “Show more prints” loads the next ones.
+
+Prints removed from the history do not go to the trash and cannot be brought back into the
+history from the interface. PlateShelf keeps them hidden in the database so that Klipper,
+OctoPrint and PrusaLink do not add them to the history again on the next poll.
 
 The history can be switched off under “Settings” → “Print history”, e.g. if a Bambu
 printer should not get an additional MQTT connection. `PRINT_HISTORY=true` or `false` in
