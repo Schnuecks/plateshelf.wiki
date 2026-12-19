@@ -1,10 +1,10 @@
-> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.10.0/docs/en/printers.md) (v1.10.0). Changes made here are overwritten; please suggest them as a pull request.
+> This page is mirrored automatically from [`docs/en/printers.md`](https://github.com/Schnuecks/plateshelf/blob/v1.11.0/docs/en/printers.md) (v1.11.0). Changes made here are overwritten; please suggest them as a pull request.
 
 # Printers and print history
 
 **English** · [Deutsch](DE-Drucker) · [← Documentation](Documentation)
 
-![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v1.10.0/docs/screenshots/settings.png)
+![Settings with printers of three types](https://github.com/Schnuecks/plateshelf/raw/v1.11.0/docs/screenshots/settings.png)
 
 ## Direct import from printers
 
@@ -212,3 +212,20 @@ plate over MQTT. The print then appears in the history like any other.
 - Newer Bambu firmware only accepts start commands from other programs in **LAN mode with
   developer mode** switched on.
 - Prusa, Klipper and OctoPrint are not supported yet.
+
+## Timelapse videos (Bambu Lab)
+
+PlateShelf can fetch finished timelapse videos from Bambu Lab printers (`/timelapse/` via FTPS)
+into `.timelapses/` in the library folder and link each video to its print in the history and on
+the project page.
+
+This is **off by default**. Switch it on under **Settings → Print history → Timelapse** (or with
+`TIMELAPSE_IMPORT=true`).
+
+- **Read-only on the printer:** PlateShelf never deletes videos on the printer.
+- **New prints only:** on the first sync after enabling, existing videos on the printer are
+  recorded as already known so old files are not downloaded.
+- **Storage limit:** an optional limit in MB removes the oldest local timelapses automatically
+  when exceeded; the print history entries remain untouched.
+- **Playback:** `.mp4` videos play directly in the browser; MJPEG `.avi` videos (such as from
+  P1/A1 printers) play via a built-in canvas player with a download link as fallback.

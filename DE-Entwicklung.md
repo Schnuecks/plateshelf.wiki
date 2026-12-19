@@ -1,4 +1,4 @@
-> Diese Seite wird automatisch aus [`docs/de/development.md`](https://github.com/Schnuecks/plateshelf/blob/v1.10.0/docs/de/development.md) gespiegelt (v1.10.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
+> Diese Seite wird automatisch aus [`docs/de/development.md`](https://github.com/Schnuecks/plateshelf/blob/v1.11.0/docs/de/development.md) gespiegelt (v1.11.0). Änderungen hier werden überschrieben; bitte als Pull Request vorschlagen.
 
 # Entwicklung
 
